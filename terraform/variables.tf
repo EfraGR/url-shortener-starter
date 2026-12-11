@@ -9,7 +9,7 @@ variable "region" {
 
 variable "evaluator_account" {
   type        = string
-  default     = "user:vdrestrepot@unal.edu.co"
+  default     = "user:maalvarezmu@unal.edu.co"
 }
 
 variable "db_tier" {
