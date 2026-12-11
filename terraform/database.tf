@@ -23,6 +23,7 @@ resource "google_sql_database_instance" "pg" {
 resource "google_sql_database" "shortener" {
   name     = "shortener"
   instance = google_sql_database_instance.pg.name
+  depends_on = [google_sql_user.shortener]
 }
 
 resource "google_sql_user" "shortener" {
