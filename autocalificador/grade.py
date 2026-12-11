@@ -20,7 +20,7 @@ from pathlib import Path
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
-EVALUADOR = "user:maalvarezmu@unal.edu.co"
+EVALUADOR = "user:vdrestrepot@unal.edu.co"
 ROLES_EVALUADOR = {"roles/viewer", "roles/resourcemanager.projectDeleter"}
 
 # Valores sembrados como trampa en el repo inicial
