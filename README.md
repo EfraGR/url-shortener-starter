@@ -335,3 +335,18 @@ incluye revisiones adicionales a las de la tabla. Sacar 100 en el autocalificado
 garantiza la nota final.
 
 Al terminar la evaluación, el proyecto se borra (sección 5).
+
+## Uso de IA
+
+Para esta entrega se usó **Kiro** (asistente de IA) como apoyo en las siguientes partes:
+
+- **Corrección de dependencias:** determinar las versiones compatibles de `fastapi` y `starlette`
+  que eliminan las vulnerabilidades (`fastapi==0.137.2`, `starlette==1.3.1`).
+- **Pipeline de GitHub Actions:** redactar el workflow de CI (`ruff`, `pip-audit` y verificación de
+  build) en `.github/workflows/ci.yml`.
+- **Infraestructura con Terraform:** diseñar y escribir la configuración de la carpeta `terraform/`
+  (Cloud Run para frontend y backend, Cloud SQL PostgreSQL, Secret Manager, Artifact Registry,
+  construcción de imágenes con buildpacks sin Dockerfile, y el acceso del evaluador).
+
+Todas las decisiones de arquitectura, la ejecución de los comandos (`gcloud`, `terraform`), corrección del código y la
+validación del despliegue fueron realizadas y revisadas manualmente.
